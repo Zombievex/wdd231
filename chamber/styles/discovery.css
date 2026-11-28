@@ -1,0 +1,60 @@
+#places {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+.place-card {
+    display: grid;
+    gap: 10px;
+    padding: 15px;
+    border: 1px solid #70676A;
+    border-radius: 10px;
+
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "name"
+        "image"
+        "address"
+        "description";
+}
+
+.place-card h2 {
+    grid-area: name;
+    background-color: transparent;
+    color: var(--text-color);
+}
+
+.place-card figure {
+    grid-area: image;
+    margin: 0;
+}
+
+.place-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.place-card address {
+    grid-area: address;
+}
+
+.place-card p {
+    grid-area: description;
+}
+
+#visit-message {
+    background-color: #D6D6D6;
+    border-left: 5px solid #32050E;
+    padding: 15px 20px;
+    margin: 20px;
+    border-radius: 5px;
+}
+
+#visit-text {
+    margin: 0;
+    font-weight: bold;
+}

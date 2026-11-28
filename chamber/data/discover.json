@@ -1,0 +1,54 @@
+{
+  "discover": [
+    {
+      "name": "Idaho Falls Temple",
+      "address": "1000 Memorial Drive, Idaho Falls, Idaho 83402, United States",
+      "description": "A very well know Temple from The Church of Jesus Christ of Latter-day Saints",
+      "image": "temple.webp"
+    },
+    {
+      "name": "Water Falls",
+      "address": "123 Fall street, Idaho Falls, ID",
+      "description": "Idaho falls gets it's name from it's many water falls!",
+      "image": "falls.webp"
+    },
+    {
+      "name": "Idaho Falls Park",
+      "address": "520 Memorial Dr, Idaho Falls, ID 83402",
+      "description": "Idaho Falls park is a great place to bring the family!",
+      "image": "park.webp"
+    },
+    {
+      "name": "Eagle Nest",
+      "address": "1075 S Utah Ave, Idaho Falls, ID 83402",
+      "description": "Famous Eagle nest that been around for years!",
+      "image": "eagle.webp"
+    },
+    {
+      "name": "Community Dirt pile",
+      "address": "45 pennyton rd, Idaho Falls, ID",
+      "description": "Idaho falls features the largest man made dirt pile on this side of the delaware!",
+      "image": "dirt.webp"
+    },
+    {
+      "name": "Angry Joe's House",
+      "address": "95 Idaho street, Idaho Falls, ID",
+      "description": "All the local kids love ding dong ditching Angry Joe's house!!",
+      "image": "angry.webp"
+    },
+    {
+      "name": "Potato Field",
+      "address": "Literally every road, Idaho Falls, ID",
+      "description": "Idaho is know for it's potatoes, and Idaho Falls is no different!",
+      "image": "potato.webp"
+    },
+    {
+      "name": "Colosseum",
+      "address": "15 main st, Idaho Falls, ID",
+      "description": "Know for it's brutal battles to the death from the 1980s, the Colosseum has been converted into a museum didicated to Idaho's history",
+      "image": "arena.webp"
+    }
+    
+    
+  ]
+}
