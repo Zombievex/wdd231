@@ -18,6 +18,16 @@
     color: var(--text-color);
 }
 
+header {
+    background-color: var(--header-color);
+    color: var(--light-text-color);
+    font-size: 26px;
+    padding: 24px;
+}
+
+header img {
+    width: 1.5%;
+}
 
 body {
     font-family: var(--body-font);
