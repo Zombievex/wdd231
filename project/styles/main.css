@@ -1,0 +1,99 @@
+.main-nav {
+    border: 3px solid var(--text-color);
+    border-radius: 30px;
+    padding: 20px;
+    max-width: 500px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.main-nav h2 {
+    margin: 0 0 30px;
+    font-size: 2rem;
+}
+
+.main-nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.main-nav a {
+    display: block;
+    padding: 12px 20px;
+    border: 2px solid #32050E;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #32050E;
+    font-weight: bold;
+    background-color: #D6D6D6;
+}
+
+.main-nav a:hover {
+    background-color: #B76E79;
+    color: white;
+}
+
+
+/* Start screen */
+#start-screen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 60px 20px;
+}
+
+#start-button {
+    font-size: 2rem;
+    padding: 20px 80px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+/* Game screen */
+#game-screen {
+    text-align: center;
+    padding: 20px;
+}
+
+#item-image {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    height: 220px;
+    object-fit: contain;
+    margin: 20px auto;
+    border-radius: 15px;
+}
+
+#timer {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+#given-price {
+    font-size: 1.5rem;
+}
+
+.game-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 250px;
+    margin: 20px auto;
+}
+
+.game-buttons button {
+    padding: 15px;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+/* Ensure hidden screens stay hidden */
+[hidden] {
+    display: none !important;
+}

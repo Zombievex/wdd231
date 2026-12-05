@@ -1,0 +1,25 @@
+@media (min-width: 1000px) {
+    .main-nav ul {
+        display: flex;
+        flex-direction: row;
+        gap: 12px;
+        width: 90%;
+    }
+
+    .main-nav li {
+        flex: 1;
+    }
+
+    .main-nav a {
+        display: block;
+        text-align: center;
+    }
+
+    .main-nav a {
+        display: block;
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+    }
+
+}

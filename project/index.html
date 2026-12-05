@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="WDD 231 – Front End Web Development, Colby Orr, this is my directory for the commerce, for BYU Pathway">
+  <meta name="author" content="Colby Orr">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+
+  <meta property="og:title" content="Money Guess">
+  <meta property="og:description" content="This is a directory used for commerce and commersating with commerces">
+  <meta property="og:image" content="https://zombievex.github.io/wdd231/chamber/images/logo.svg">
+  <meta property="og:url" content="https://zombievex.github.io/wdd231/chamber/directory.html">
+
+  <link rel="stylesheet" href="styles/siteplan.css">
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/main-large.css">
+
+  <script src="scripts/date.js" defer></script>
+  <script src="scripts/game.js" defer></script>
+  <title>WDD 231 – Directory – Colby Orr</title>
+
+  <link rel="icon" href="favicon.ico">
+</head>
+
+<body>
+  <header>
+    <span class="title">
+      <img src="images/logo.ico" alt="Logo">
+      MoneyGuess
+    </span>
+    <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+            <li><a href="tutorial.html">How to Play</a></li>
+            <li><a href="scores.html">High Scores</a></li>
+        </ul>
+    </nav>
+  </header>
+
+
+  <main>
+    <p id="highscore">High Score: 0</p>
+
+    <!-- Start Screen -->
+    <section id="start-screen">
+        <button id="start-button">Start</button>
+
+        <label for="difficulty">Difficulty:</label>
+        <select id="difficulty">
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+        </select>
+        <label for="difficulty">Length:</label>
+        <select id="length">
+            <option value="short">Blitz</option>
+            <option value="medium">Average</option>
+            <option value="long">Endurance</option>
+        </select>
+    </section>
+
+    <!-- Game Screen -->
+    <section id="game-screen" hidden>
+        <p id="timer">Time: 30</p>
+        <p id="score">Score: 0</p>
+
+        <h2 id="item-name">Item Name</h2>
+        <img id="item-image" src="" alt="">
+
+        <p id="given-price">Given Price: $0</p>
+
+        <h2 id="item-name">Actual price is:</h2>
+        <div class="game-buttons">
+            <button id="higher-button">Higher</button>
+            <button id="lower-button">Lower</button>
+        </div>
+    </section>
+   </main>
+
+
+  <footer>
+    <p>WDD231 Class Project</p>
+    <p>
+      &copy; <span id="currentyear"></span> &#10070; Colby Orr &#10070; Idaho, United States
+    </p>
+    <p>
+      lastModified <span id="lastModified"></span>
+    </p>
+  </footer>
+
+
+</body>
+
+</html>

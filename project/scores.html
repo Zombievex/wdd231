@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="WDD 231 – Front End Web Development, Colby Orr, this is my score page for my money guess game, for BYU Pathway">
+  <meta name="author" content="Colby Orr">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+
+  <meta property="og:title" content="Money Guess">
+  <meta property="og:description" content="This is a high score page for the game money guess">
+  <meta property="og:image" content="https://zombievex.github.io/wdd231/chamber/images/logo.svg">
+  <meta property="og:url" content="https://zombievex.github.io/wdd231/chamber/directory.html">
+
+  <link rel="stylesheet" href="styles/siteplan.css">
+  <link rel="stylesheet" href="styles/score.css">
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/main-large.css">
+
+  <script src="scripts/date.js" defer></script>
+  <script src="scripts/score.js" defer></script>
+  <title>WDD 231 – High Scores – Colby Orr</title>
+
+  <link rel="icon" href="favicon.ico">
+</head>
+
+<body>
+  <header>
+    <span class="title">
+      <img src="images/logo.ico" alt="Logo">
+      MoneyGuess
+    </span>
+    <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+            <li><a href="index.html">Play Now</a></li>
+            <li><a href="tutorial.html">How to Play</a></li>
+        </ul>
+    </nav>
+  </header>
+
+
+  <main>
+    <section class="scores-container">
+      <h1>High Scores</h1>
+
+      <div class="scores-scroll">
+          <div class="scores-grid">
+              <div class="scores-header">Score</div>
+              <div class="scores-header">Difficulty</div>
+              <div class="scores-header">Length</div>
+              <div class="scores-header">Accuracy</div>
+              <div class="scores-header">Questions</div>
+          </div>
+
+          <div id="scores-list" class="scores-grid"></div>
+      </div>
+  </section>
+  
+</main>
+
+
+  <footer>
+    <p>WDD231 Final Project</p>
+    <p>
+      &copy; <span id="currentyear"></span> &#10070; Colby Orr &#10070; Idaho, United States
+    </p>
+    <p>
+      lastModified <span id="lastModified"></span>
+    </p>
+  </footer>
+
+
+</body>
+
+</html>

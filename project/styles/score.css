@@ -1,0 +1,45 @@
+.scores-container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 15px;
+}
+
+.scores-scroll {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.scores-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(110px, 1fr));
+    gap: 10px;
+    min-width: 650px;
+    text-align: center;
+}
+
+.scores-header {
+    padding: 15px 10px;
+    background-color: var(--primary-color);
+    color: var(--light-text-color);
+    font-weight: bold;
+}
+
+.score-cell {
+    padding: 12px 8px;
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+}
+
+/* Smaller screens */
+@media (max-width: 600px) {
+    .scores-grid {
+        gap: 5px;
+    }
+
+    .scores-header,
+    .score-cell {
+        padding: 10px 5px;
+        font-size: 0.9rem;
+    }
+}
